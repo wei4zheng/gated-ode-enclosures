@@ -2,6 +2,9 @@ import os, sys, re, pickle
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); R_ = os.path.join(H, '..', 'results'); sys.path.insert(0, os.path.join(H, '..', 'src')); PARTIAL = 'partial' in sys.argv
 o = pickle.load(open(os.path.join(R_, 'final_r2.pkl'), 'rb')); tot = o['tot']; rd = lambda n: open(os.path.join(R_, n + '.txt'), encoding='utf-8-sig').read(); fl = float
+# Table 6 uses the logistic regression recomputed after the test (checks/logit_fix.py); the archived values must match its 'original' entries.
+import json; LF_ = json.load(open(os.path.join(H, '..', 'checks', 'logit_fix.json'), encoding='utf-8'))
+for f_ in range(4): assert np.allclose(o['score', f_]['Logit'], LF_['original']['logit'][f_], atol=1e-9, rtol=0); o['score', f_]['Logit'] = tuple(LF_['fixed']['logit'][f_])
 
 # ---------------- Tables 5 and 6: final test, second run
 def row2(m, k, label):
