@@ -1,0 +1,9 @@
+/data/
+/figures/
+__pycache__/
+*.py[cod]
+*.npz
+*.npy
+*.tmp
+*.lock
+.venv/

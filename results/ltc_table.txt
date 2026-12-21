@@ -1,0 +1,18 @@
+synaptic LTC networks (ncps parameter ranges), 16 units, 4 inputs, 30 gaps, 200 admissible solutions, 6 seeds; state radius r0, input error e
+per method: largest share of states outside the box over the seeds / median box width; spread = sampled spread of the solutions (lower bound of the true width)
+wmax=1.0 r0=0.05 e=0.05 gap=0.1: flow1 0.0000 0.5066 | flow4 0.0000 0.4233 | sep1 0.0000 2.3881 | emb 0.0000 0.3810 | frozen 0.0023 0.3705 | spread 0.0455
+wmax=1.0 r0=0.05 e=0.05 gap=1.0: flow1 0.0000 0.6912 | flow4 0.0000 0.4584 | sep1 0.0000 2.3481 | emb 0.0000 0.3818 | frozen 0.2313 0.4059 | spread 0.0722
+wmax=1.0 r0=0.05 e=0.05 gap=3.0: flow1 0.0000 0.6986 | flow4 0.0000 0.4090 | sep1 0.0000 2.3490 | emb 0.0000 0.3077 | frozen 0.2768 0.4044 | spread 0.0722
+wmax=1.0 r0=0.05 e=0.05 gap=7.0: flow1 0.0000 0.6987 | flow4 0.0000 0.4045 | sep1 0.0000 2.3499 | emb 0.0000 0.2946 | frozen 0.2769 0.4040 | spread 0.0722
+wmax=1.0 r0=0.01 e=0.01 gap=0.1: flow1 0.0000 0.2729 | flow4 0.0000 0.1326 | sep1 0.0000 1.8118 | emb 0.0001 0.0803 | frozen 0.1317 0.0766 | spread 0.0091
+wmax=1.0 r0=0.01 e=0.01 gap=1.0: flow1 0.0000 0.5331 | flow4 0.0000 0.2608 | sep1 0.0000 2.0470 | emb 0.0000 0.1079 | frozen 0.7735 0.0924 | spread 0.0144
+wmax=1.0 r0=0.01 e=0.01 gap=3.0: flow1 0.0000 0.5385 | flow4 0.0000 0.2565 | sep1 0.0000 2.1086 | emb 0.0000 0.0738 | frozen 0.7896 0.0928 | spread 0.0144
+wmax=1.0 r0=0.01 e=0.01 gap=7.0: flow1 0.0000 0.5385 | flow4 0.0000 0.2516 | sep1 0.0000 2.1110 | emb 0.0000 0.0659 | frozen 0.7898 0.0929 | spread 0.0144
+wmax=3.0 r0=0.05 e=0.05 gap=0.1: flow1 0.0000 0.8102 | flow4 0.0000 0.6621 | sep1 0.0000 3.4503 | emb 0.0000 0.5821 | frozen 0.0414 0.5849 | spread 0.0748
+wmax=3.0 r0=0.05 e=0.05 gap=1.0: flow1 0.0000 0.9566 | flow4 0.0000 0.6759 | sep1 0.0000 3.5693 | emb 0.0000 0.5598 | frozen 0.2659 0.5771 | spread 0.0704
+wmax=3.0 r0=0.05 e=0.05 gap=3.0: flow1 0.0000 0.9574 | flow4 0.0000 0.6595 | sep1 0.0000 3.5812 | emb 0.0000 0.5118 | frozen 0.2661 0.5777 | spread 0.0704
+wmax=3.0 r0=0.05 e=0.05 gap=7.0: flow1 0.0000 0.9574 | flow4 0.0000 0.6592 | sep1 0.0000 3.5812 | emb 0.0000 0.5108 | frozen 0.2661 0.5777 | spread 0.0704
+wmax=3.0 r0=0.01 e=0.01 gap=0.1: flow1 0.0000 0.6478 | flow4 0.0000 0.3215 | sep1 0.0000 2.9893 | emb 0.0008 0.1845 | frozen 0.3939 0.1578 | spread 0.0150
+wmax=3.0 r0=0.01 e=0.01 gap=1.0: flow1 0.0000 0.8037 | flow4 0.0000 0.5118 | sep1 0.0000 3.2038 | emb 0.0000 0.2120 | frozen 0.7702 0.1497 | spread 0.0141
+wmax=3.0 r0=0.01 e=0.01 gap=3.0: flow1 0.0000 0.8057 | flow4 0.0000 0.5000 | sep1 0.0000 3.2180 | emb 0.0000 0.1442 | frozen 0.7716 0.1478 | spread 0.0141
+wmax=3.0 r0=0.01 e=0.01 gap=7.0: flow1 0.0000 0.8057 | flow4 0.0000 0.5003 | sep1 0.0000 3.2180 | emb 0.0000 0.1358 | frozen 0.7716 0.1478 | spread 0.0141

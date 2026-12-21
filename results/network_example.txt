@@ -1,0 +1,23 @@
+A. one step per gap, 30 gaps with jumps, 8 networks x 20 admissible solutions: share of state entries outside the box / median box width at the end
+  q=0.5 gap  0.1: ours   0.0% / 0.32 | mixed   5.0% / 0.31 | euler   0.0% / 1.81
+  q=0.5 gap    1: ours   0.0% / 0.252 | mixed  42.7% / 0.191 | euler   0.5% / 5.47e+04
+  q=0.5 gap    3: ours   0.0% / 0.238 | mixed  94.8% / 0.736 | euler   2.2% / 8.11e+10
+  q=0.5 gap    7: ours   0.0% / 0.233 | mixed  96.9% / 1.28e+05 | euler   4.6% / 1.83e+18
+  q=0.5 gap   15: ours   0.0% / 0.226 | mixed  97.6% / 1.06e+20 | euler   8.0% / 2.31e+26
+  q=0.95 gap  0.1: ours   0.0% / 0.413 | mixed   2.1% / 0.391 | euler   0.0% / 2.4
+  q=0.95 gap    1: ours   0.0% / 0.511 | mixed  28.2% / 0.31 | euler   0.4% / 7.39e+04
+  q=0.95 gap    3: ours   0.0% / 0.573 | mixed  93.4% / 0.736 | euler   2.0% / 1.11e+11
+  q=0.95 gap    7: ours   0.0% / 0.635 | mixed  96.7% / 1.07e+04 | euler   4.1% / 2.42e+18
+  q=0.95 gap   15: ours   0.0% / 0.673 | mixed  97.6% / 5.74e+19 | euler   7.0% / 2.92e+26
+B. exactly known data, gap 1, 200 gaps: final box width by number of substeps n (first order = halves each time)
+  q=0.5 ours   1.66e-01 8.24e-02 4.12e-02 2.06e-02 1.03e-02 5.14e-03
+  q=0.5 euler  0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+  q=0.95 ours   4.55e-01 2.27e-01 1.13e-01 5.66e-02 2.83e-02 1.42e-02
+  q=0.95 euler  0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+C. width over time (uncertain data, gap 1, one step): after 10, 100, 1000, 5000 gaps
+  q=0.5 ours 0.8273 0.6129 0.5356 0.4826
+  q=0.95 ours 1.3535 1.0319 0.9126 0.9125
+D. cost of one step: proposed box / one RK4 step of a single solution (ms)
+  K=20: 1.61 / 0.034
+  K=100: 6.12 / 0.288
+  K=400: 187.41 / 0.619

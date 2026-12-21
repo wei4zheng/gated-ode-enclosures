@@ -1,0 +1,16 @@
+graph model, one step per gap, 8 networks x 20 admissible solutions: share outside / median final width (separable | switching), and width ratio
+  q0=0.5 gap  0.1: sep 0.00% / 0.3198 | flow 0.00% / 0.3197 | ratio 0.999
+  q0=0.5 gap    1: sep 0.00% / 0.2520 | flow 0.00% / 0.2495 | ratio 0.990
+  q0=0.5 gap    3: sep 0.00% / 0.2377 | flow 0.00% / 0.2285 | ratio 0.961
+  q0=0.5 gap    7: sep 0.00% / 0.2327 | flow 0.00% / 0.2206 | ratio 0.948
+  q0=0.5 gap   15: sep 0.00% / 0.2259 | flow 0.00% / 0.2238 | ratio 0.991
+  q0=0.95 gap  0.1: sep 0.00% / 0.4130 | flow 0.00% / 0.4124 | ratio 0.999
+  q0=0.95 gap    1: sep 0.00% / 0.5115 | flow 0.00% / 0.5021 | ratio 0.982
+  q0=0.95 gap    3: sep 0.00% / 0.5733 | flow 0.00% / 0.5469 | ratio 0.954
+  q0=0.95 gap    7: sep 0.00% / 0.6353 | flow 0.00% / 0.6208 | ratio 0.977
+  q0=0.95 gap   15: sep 0.00% / 0.6727 | flow 0.00% / 0.6709 | ratio 0.997
+  q0=3.0 gap  0.1: sep 0.00% / 1.1449 | flow 0.00% / 1.1417 | ratio 0.997
+  q0=3.0 gap    1: sep 0.00% / 5.1169 | flow 0.00% / 5.1164 | ratio 1.000
+  q0=3.0 gap    3: sep 0.00% / 5.1734 | flow 0.00% / 5.1734 | ratio 1.000
+  q0=3.0 gap    7: sep 0.00% / 5.1975 | flow 0.00% / 5.1975 | ratio 1.000
+  q0=3.0 gap   15: sep 0.00% / 5.2052 | flow 0.00% / 5.2052 | ratio 1.000

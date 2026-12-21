@@ -1,0 +1,49 @@
+Jobs run on the CPU by ltc_warn_job.py (window 2008-2010 with interval loss; window 2011-2012, both trainings).  The other jobs are in ltc_warn_dev_gpu.txt (GPU run).
+fold 2 cert seed 0 epoch 58 1981s AUPRC 0.5093
+  return error 0.05         attained 0.0040 | ours1 0.0048 ours4 0.0043 ours16 0.0042 ratio 1.06 violation -3.4e-04 | sep1 0.9913 sep16 0.9901 | frozen1 0.0041 (escapes 58%) frozen4 0.0041 (escapes 15%) frozen16 0.0041 (escapes 2%)
+  return error 0.1          attained 0.0079 | ours1 0.0089 ours4 0.0085 ours16 0.0083 ratio 1.05 violation -6.1e-04 | sep1 0.9928 sep16 0.9918 | frozen1 0.0082 (escapes 34%) frozen4 0.0083 (escapes 3%) frozen16 0.0083 (escapes 1%)
+  return error 0.2          attained 0.0155 | ours1 0.0170 ours4 0.0166 ours16 0.0164 ratio 1.06 violation -1.0e-03 | sep1 0.9949 sep16 0.9944 | frozen1 0.0163 (escapes 11%) frozen4 0.0164 (escapes 1%) frozen16 0.0164 (escapes 0%)
+  one market missing today  attained 0.0000 | ours1 0.0008 ours4 0.0002 ours16 0.0000 ratio 36449.81 violation -4.7e-05 | sep1 0.9904 sep16 0.9888 | frozen1 0.0000 (escapes 88%) frozen4 0.0000 (escapes 88%) frozen16 0.0000 (escapes 88%) | own market 0.0547 (attained 0.0464)
+fold 2 cert seed 1 epoch 59 1975s AUPRC 0.4846
+  return error 0.05         attained 0.0041 | ours1 0.0053 ours4 0.0048 ours16 0.0046 ratio 1.07 violation -4.1e-04 | sep1 0.9032 sep16 0.8957 | frozen1 0.0045 (escapes 31%) frozen4 0.0045 (escapes 4%) frozen16 0.0045 (escapes 0%)
+  return error 0.1          attained 0.0082 | ours1 0.0099 ours4 0.0094 ours16 0.0092 ratio 1.07 violation -7.8e-04 | sep1 0.9106 sep16 0.9051 | frozen1 0.0091 (escapes 14%) frozen4 0.0090 (escapes 1%) frozen16 0.0090 (escapes 0%)
+  return error 0.2          attained 0.0161 | ours1 0.0190 ours4 0.0185 ours16 0.0182 ratio 1.07 violation -1.5e-03 | sep1 0.9225 sep16 0.9190 | frozen1 0.0182 (escapes 3%) frozen4 0.0182 (escapes 0%) frozen16 0.0182 (escapes 0%)
+  one market missing today  attained 0.0000 | ours1 0.0007 ours4 0.0002 ours16 0.0000 ratio 31880.00 violation -4.7e-05 | sep1 0.9025 sep16 0.8954 | frozen1 0.0000 (escapes 88%) frozen4 0.0000 (escapes 88%) frozen16 0.0000 (escapes 88%) | own market 0.0617 (attained 0.0457)
+fold 2 cert seed 2 epoch 28 1367s AUPRC 0.3623
+  return error 0.05         attained 0.0025 | ours1 0.0033 ours4 0.0032 ours16 0.0031 ratio 1.33 violation -1.6e-03 | sep1 0.6753 sep16 0.6489 | frozen1 0.0031 (escapes 0%) frozen4 0.0031 (escapes 0%) frozen16 0.0031 (escapes 0%)
+  return error 0.1          attained 0.0049 | ours1 0.0064 ours4 0.0063 ours16 0.0062 ratio 1.34 violation -3.1e-03 | sep1 0.6912 sep16 0.6710 | frozen1 0.0062 (escapes 0%) frozen4 0.0062 (escapes 0%) frozen16 0.0062 (escapes 0%)
+  return error 0.2          attained 0.0097 | ours1 0.0125 ours4 0.0124 ours16 0.0124 ratio 1.34 violation -6.3e-03 | sep1 0.7221 sep16 0.7067 | frozen1 0.0124 (escapes 0%) frozen4 0.0124 (escapes 0%) frozen16 0.0124 (escapes 0%)
+  one market missing today  attained 0.0000 | ours1 0.0002 ours4 0.0000 ours16 0.0000 ratio 8806.53 violation -1.9e-05 | sep1 0.6818 sep16 0.6067 | frozen1 0.0000 (escapes 88%) frozen4 0.0000 (escapes 88%) frozen16 0.0000 (escapes 88%) | own market 0.0817 (attained 0.0483)
+fold 2 cert ensemble AUPRC 0.4820
+fold 3 plain seed 0 epoch 1 40s AUPRC 0.1338
+  return error 0.05         attained 0.0038 | ours1 0.0349 ours4 0.0324 ours16 0.0315 ratio 8.01 violation -1.2e-01 | sep1 0.9996 sep16 0.9996 | frozen1 0.0312 (escapes 0%) frozen4 0.0312 (escapes 0%) frozen16 0.0312 (escapes 0%)
+  return error 0.1          attained 0.0075 | ours1 0.0660 ours4 0.0632 ours16 0.0626 ratio 8.10 violation -2.4e-01 | sep1 0.9996 sep16 0.9996 | frozen1 0.0624 (escapes 0%) frozen4 0.0623 (escapes 0%) frozen16 0.0623 (escapes 0%)
+  return error 0.2          attained 0.0146 | ours1 0.1293 ours4 0.1265 ours16 0.1259 ratio 8.50 violation -4.7e-01 | sep1 0.9997 sep16 0.9996 | frozen1 0.1257 (escapes 0%) frozen4 0.1257 (escapes 0%) frozen16 0.1257 (escapes 0%)
+  one market missing today  attained 0.0000 | ours1 0.0035 ours4 0.0009 ours16 0.0002 ratio 195517.85 violation -7.0e-04 | sep1 0.9996 sep16 0.9995 | frozen1 0.0000 (escapes 88%) frozen4 0.0000 (escapes 88%) frozen16 0.0000 (escapes 88%) | own market 0.8806 (attained 0.1056)
+fold 3 plain seed 1 epoch 1 32s AUPRC 0.1317
+  return error 0.05         attained 0.0041 | ours1 0.0374 ours4 0.0351 ours16 0.0346 ratio 8.20 violation -1.2e-01 | sep1 0.9910 sep16 0.9906 | frozen1 0.0344 (escapes 0%) frozen4 0.0344 (escapes 0%) frozen16 0.0344 (escapes 0%)
+  return error 0.1          attained 0.0080 | ours1 0.0722 ours4 0.0697 ours16 0.0690 ratio 8.30 violation -2.2e-01 | sep1 0.9914 sep16 0.9911 | frozen1 0.0688 (escapes 0%) frozen4 0.0688 (escapes 0%) frozen16 0.0688 (escapes 0%)
+  return error 0.2          attained 0.0156 | ours1 0.1410 ours4 0.1385 ours16 0.1379 ratio 8.55 violation -4.4e-01 | sep1 0.9921 sep16 0.9920 | frozen1 0.1377 (escapes 0%) frozen4 0.1377 (escapes 0%) frozen16 0.1377 (escapes 0%)
+  one market missing today  attained 0.0000 | ours1 0.0026 ours4 0.0006 ours16 0.0002 ratio 137342.42 violation -4.6e-04 | sep1 0.9906 sep16 0.9902 | frozen1 0.0000 (escapes 88%) frozen4 0.0000 (escapes 88%) frozen16 0.0000 (escapes 88%) | own market 0.8035 (attained 0.0896)
+fold 3 plain seed 2 epoch 1 31s AUPRC 0.1327
+  return error 0.05         attained 0.0072 | ours1 0.0515 ours4 0.0499 ours16 0.0495 ratio 6.70 violation -1.4e-01 | sep1 0.9719 sep16 0.9699 | frozen1 0.0494 (escapes 0%) frozen4 0.0494 (escapes 0%) frozen16 0.0494 (escapes 0%)
+  return error 0.1          attained 0.0143 | ours1 0.1008 ours4 0.0985 ours16 0.0980 ratio 6.80 violation -2.6e-01 | sep1 0.9737 sep16 0.9724 | frozen1 0.0978 (escapes 0%) frozen4 0.0978 (escapes 0%) frozen16 0.0978 (escapes 0%)
+  return error 0.2          attained 0.0283 | ours1 0.1950 ours4 0.1933 ours16 0.1929 ratio 6.86 violation -5.0e-01 | sep1 0.9769 sep16 0.9762 | frozen1 0.1927 (escapes 0%) frozen4 0.1927 (escapes 0%) frozen16 0.1927 (escapes 0%)
+  one market missing today  attained 0.0000 | ours1 0.0025 ours4 0.0006 ours16 0.0002 ratio 134943.33 violation -3.8e-04 | sep1 0.9706 sep16 0.9644 | frozen1 0.0000 (escapes 88%) frozen4 0.0000 (escapes 88%) frozen16 0.0000 (escapes 88%) | own market 0.8590 (attained 0.1500)
+fold 3 plain ensemble AUPRC 0.1397
+fold 3 cert seed 0 epoch 50 2174s AUPRC 0.2118
+  return error 0.05         attained 0.0044 | ours1 0.0060 ours4 0.0049 ours16 0.0046 ratio 1.04 violation -2.6e-04 | sep1 0.8196 sep16 0.1244 | frozen1 0.0045 (escapes 94%) frozen4 0.0045 (escapes 58%) frozen16 0.0045 (escapes 11%)
+  return error 0.1          attained 0.0088 | ours1 0.0103 ours4 0.0093 ours16 0.0091 ratio 1.03 violation -5.1e-04 | sep1 0.8563 sep16 0.2710 | frozen1 0.0090 (escapes 81%) frozen4 0.0090 (escapes 31%) frozen16 0.0090 (escapes 3%)
+  return error 0.2          attained 0.0178 | ours1 0.0196 ours4 0.0188 ours16 0.0185 ratio 1.03 violation -1.2e-03 | sep1 0.9085 sep16 0.6831 | frozen1 0.0184 (escapes 55%) frozen4 0.0184 (escapes 9%) frozen16 0.0184 (escapes 0%)
+  one market missing today  attained 0.0000 | ours1 0.0013 ours4 0.0003 ours16 0.0001 ratio 57697.97 violation -6.4e-05 | sep1 0.8107 sep16 0.0317 | frozen1 0.0000 (escapes 88%) frozen4 0.0000 (escapes 88%) frozen16 0.0000 (escapes 88%) | own market 0.0522 (attained 0.0472)
+fold 3 cert seed 1 epoch 21 1324s AUPRC 0.1564
+  return error 0.05         attained 0.0040 | ours1 0.0050 ours4 0.0047 ours16 0.0046 ratio 1.16 violation -1.6e-03 | sep1 0.9627 sep16 0.9603 | frozen1 0.0046 (escapes 0%) frozen4 0.0046 (escapes 0%) frozen16 0.0046 (escapes 0%)
+  return error 0.1          attained 0.0079 | ours1 0.0095 ours4 0.0092 ours16 0.0092 ratio 1.16 violation -3.1e-03 | sep1 0.9647 sep16 0.9628 | frozen1 0.0091 (escapes 0%) frozen4 0.0091 (escapes 0%) frozen16 0.0091 (escapes 0%)
+  return error 0.2          attained 0.0157 | ours1 0.0186 ours4 0.0183 ours16 0.0182 ratio 1.17 violation -6.4e-03 | sep1 0.9680 sep16 0.9668 | frozen1 0.0182 (escapes 0%) frozen4 0.0182 (escapes 0%) frozen16 0.0182 (escapes 0%)
+  one market missing today  attained 0.0000 | ours1 0.0004 ours4 0.0001 ours16 0.0000 ratio 18649.05 violation -2.9e-05 | sep1 0.9627 sep16 0.9586 | frozen1 0.0000 (escapes 88%) frozen4 0.0000 (escapes 88%) frozen16 0.0000 (escapes 88%) | own market 0.1167 (attained 0.0869)
+fold 3 cert seed 2 epoch 7 756s AUPRC 0.1449
+  return error 0.05         attained 0.0041 | ours1 0.0126 ours4 0.0123 ours16 0.0122 ratio 3.01 violation -2.9e-02 | sep1 0.9207 sep16 0.9097 | frozen1 0.0122 (escapes 0%) frozen4 0.0122 (escapes 0%) frozen16 0.0122 (escapes 0%)
+  return error 0.1          attained 0.0082 | ours1 0.0247 ours4 0.0243 ours16 0.0243 ratio 3.07 violation -5.6e-02 | sep1 0.9244 sep16 0.9174 | frozen1 0.0243 (escapes 0%) frozen4 0.0243 (escapes 0%) frozen16 0.0243 (escapes 0%)
+  return error 0.2          attained 0.0162 | ours1 0.0489 ours4 0.0486 ours16 0.0485 ratio 3.13 violation -1.1e-01 | sep1 0.9310 sep16 0.9269 | frozen1 0.0485 (escapes 0%) frozen4 0.0485 (escapes 0%) frozen16 0.0485 (escapes 0%)
+  one market missing today  attained 0.0000 | ours1 0.0004 ours4 0.0001 ours16 0.0000 ratio 21187.59 violation -4.9e-05 | sep1 0.9207 sep16 0.8832 | frozen1 0.0000 (escapes 88%) frozen4 0.0000 (escapes 88%) frozen16 0.0000 (escapes 88%) | own market 0.6210 (attained 0.1106)
+fold 3 cert ensemble AUPRC 0.2011

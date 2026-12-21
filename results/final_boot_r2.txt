@@ -1,0 +1,16 @@
+cert - Logit          AUPRC    windows [-0.0134  0.0058 -0.0383 -0.0027] mean -0.0121  95% CI [-0.0243, +0.0091]
+cert - Logit          log loss windows [0.0064 0.0076 0.0047 0.0154] mean +0.0085  95% CI [+0.0021, +0.0152]
+cert - GRU            AUPRC    windows [-0.0048 -0.0029 -0.0095  0.0082] mean -0.0023  95% CI [-0.0125, +0.0108]
+cert - GRU            log loss windows [ 0.0013  0.0013 -0.0026  0.0028] mean +0.0007  95% CI [-0.0033, +0.0062]
+cert - LSTM           AUPRC    windows [-0.0084 -0.0068 -0.0126  0.0071] mean -0.0052  95% CI [-0.0132, +0.0084]
+cert - LSTM           log loss windows [ 0.0028 -0.0025 -0.0063  0.0044] mean -0.0004  95% CI [-0.0047, +0.0049]
+cert - plain          AUPRC    windows [-0.0063 -0.0092  0.0062  0.017 ] mean +0.0019  95% CI [-0.0043, +0.0087]
+cert - plain          log loss windows [ 0.006  -0.0005  0.0035  0.0004] mean +0.0024  95% CI [-0.0010, +0.0062]
+cert - plain2         AUPRC    windows [-0.0044 -0.0084  0.0042  0.0177] mean +0.0023  95% CI [-0.0030, +0.0087]
+cert - plain2         log loss windows [ 0.0071 -0.0007  0.003  -0.0005] mean +0.0022  95% CI [-0.0007, +0.0059]
+cert - cert shuffled  AUPRC    windows [0.0739 0.0287 0.0963 0.0552] mean +0.0635  95% CI [+0.0439, +0.0813]
+cert - cert shuffled  log loss windows [-0.0159 -0.0071 -0.0232 -0.0179] mean -0.0160  95% CI [-0.0222, -0.0115]
+window 0 days 1008 event rate 0.1374 mean forecast {'Logit': 0.126, 'GRU': 0.1071, 'cert': 0.109}
+window 1 days 754 event rate 0.0753 mean forecast {'Logit': 0.1158, 'GRU': 0.127, 'cert': 0.1298}
+window 2 days 756 event rate 0.1634 mean forecast {'Logit': 0.1709, 'GRU': 0.1302, 'cert': 0.1345}
+window 3 days 996 event rate 0.095 mean forecast {'Logit': 0.1258, 'GRU': 0.134, 'cert': 0.1475}

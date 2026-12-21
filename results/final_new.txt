@@ -1,0 +1,98 @@
+markets ['EUR', 'AUD', 'KRW', 'INR'] folds [(2010, 2012, 2016), (2014, 2016, 2019), (2017, 2019, 2022), (2020, 2022, 2026)] days 9310 event rate {'EUR': np.float32(0.118), 'AUD': np.float32(0.12), 'KRW': np.float32(0.127), 'INR': np.float32(0.127)}
+fold 0 GRU 13s
+fold 0 LSTM 8s
+fold 0 plain 391s
+  fold 0 seed 0 return error 0.05         violation -3.0e-03 width 0.0149 ratio 1.10 embedding-Euler escapes n=1/4/16 100%/100%/52%
+  fold 0 seed 0 return error 0.1          violation -5.2e-03 width 0.0296 ratio 1.10 embedding-Euler escapes n=1/4/16 99%/91%/9%
+  fold 0 seed 0 return error 0.2          violation -9.8e-03 width 0.0650 ratio 1.23 embedding-Euler escapes n=1/4/16 51%/22%/0%
+  fold 0 seed 0 5% past returns missing   violation -1.7e-03 width 0.0178 ratio 1.26 embedding-Euler escapes n=1/4/16 91%/81%/39%
+  fold 0 seed 0 one market missing today  violation -7.0e-04 width 0.0737 ratio 1.78 embedding-Euler escapes n=1/4/16 21%/0%/0%
+  fold 0 seed 1 return error 0.05         violation -1.7e-02 width 0.0202 ratio 1.36 embedding-Euler escapes n=1/4/16 99%/49%/0%
+  fold 0 seed 1 return error 0.1          violation -3.5e-02 width 0.0396 ratio 1.36 embedding-Euler escapes n=1/4/16 98%/0%/0%
+  fold 0 seed 1 return error 0.2          violation -6.8e-02 width 0.0802 ratio 1.43 embedding-Euler escapes n=1/4/16 28%/0%/0%
+  fold 0 seed 1 5% past returns missing   violation -4.9e-03 width 0.0247 ratio 1.70 embedding-Euler escapes n=1/4/16 89%/39%/5%
+  fold 0 seed 1 one market missing today  violation -1.4e-03 width 0.1094 ratio 1.75 embedding-Euler escapes n=1/4/16 0%/0%/0%
+  fold 0 seed 2 return error 0.05         violation -1.6e-02 width 0.0182 ratio 1.28 embedding-Euler escapes n=1/4/16 100%/95%/0%
+  fold 0 seed 2 return error 0.1          violation -3.1e-02 width 0.0359 ratio 1.28 embedding-Euler escapes n=1/4/16 100%/1%/0%
+  fold 0 seed 2 return error 0.2          violation -5.7e-02 width 0.0736 ratio 1.34 embedding-Euler escapes n=1/4/16 44%/0%/0%
+  fold 0 seed 2 5% past returns missing   violation -4.0e-03 width 0.0224 ratio 1.51 embedding-Euler escapes n=1/4/16 93%/51%/7%
+  fold 0 seed 2 one market missing today  violation -1.4e-03 width 0.1030 ratio 1.95 embedding-Euler escapes n=1/4/16 0%/0%/0%
+fold 0 cert 3236s
+fold 0 (2010, 2012, 2016) AUPRC / log loss {'Logit': (0.2334, 0.382), 'GRU': (0.2299, 0.3864), 'GRU shuffled': (0.1429, 0.411), 'LSTM': (0.2329, 0.3866), 'LSTM shuffled': (0.152, 0.4111), 'plain': (0.2287, 0.3811), 'plain shuffled': (0.1431, 0.4045), 'cert': (0.2222, 0.3873), 'cert shuffled': (0.1482, 0.4034)}
+fold 1 GRU 25s
+fold 1 LSTM 17s
+fold 1 plain 558s
+  fold 1 seed 0 return error 0.05         violation -4.8e-03 width 0.0187 ratio 1.17 embedding-Euler escapes n=1/4/16 100%/100%/10%
+  fold 1 seed 0 return error 0.1          violation -8.8e-03 width 0.0364 ratio 1.16 embedding-Euler escapes n=1/4/16 100%/50%/1%
+  fold 1 seed 0 return error 0.2          violation -1.6e-02 width 0.0780 ratio 1.32 embedding-Euler escapes n=1/4/16 39%/6%/0%
+  fold 1 seed 0 5% past returns missing   violation -2.9e-03 width 0.0215 ratio 1.44 embedding-Euler escapes n=1/4/16 92%/70%/25%
+  fold 1 seed 0 one market missing today  violation -7.8e-04 width 0.1015 ratio 2.74 embedding-Euler escapes n=1/4/16 4%/0%/0%
+  fold 1 seed 1 return error 0.05         violation -5.5e-03 width 0.0198 ratio 1.20 embedding-Euler escapes n=1/4/16 100%/97%/10%
+  fold 1 seed 1 return error 0.1          violation -1.1e-02 width 0.0388 ratio 1.20 embedding-Euler escapes n=1/4/16 100%/33%/0%
+  fold 1 seed 1 return error 0.2          violation -2.1e-02 width 0.0761 ratio 1.21 embedding-Euler escapes n=1/4/16 83%/9%/0%
+  fold 1 seed 1 5% past returns missing   violation -3.3e-03 width 0.0252 ratio 1.58 embedding-Euler escapes n=1/4/16 98%/64%/17%
+  fold 1 seed 1 one market missing today  violation -8.1e-04 width 0.1022 ratio 1.35 embedding-Euler escapes n=1/4/16 29%/0%/0%
+  fold 1 seed 2 return error 0.05         violation -2.6e-03 width 0.0166 ratio 1.10 embedding-Euler escapes n=1/4/16 100%/100%/62%
+  fold 1 seed 2 return error 0.1          violation -4.4e-03 width 0.0331 ratio 1.11 embedding-Euler escapes n=1/4/16 100%/86%/12%
+  fold 1 seed 2 return error 0.2          violation -7.6e-03 width 0.0732 ratio 1.25 embedding-Euler escapes n=1/4/16 47%/8%/1%
+  fold 1 seed 2 5% past returns missing   violation -1.9e-03 width 0.0199 ratio 1.23 embedding-Euler escapes n=1/4/16 92%/83%/43%
+  fold 1 seed 2 one market missing today  violation -6.3e-04 width 0.0946 ratio 1.78 embedding-Euler escapes n=1/4/16 4%/0%/0%
+fold 1 cert 4359s
+fold 1 (2014, 2016, 2019) AUPRC / log loss {'Logit': (0.1045, 0.2669), 'GRU': (0.1119, 0.2703), 'GRU shuffled': (0.0807, 0.279), 'LSTM': (0.1161, 0.2755), 'LSTM shuffled': (0.0811, 0.2845), 'plain': (0.1215, 0.2747), 'plain shuffled': (0.0832, 0.284), 'cert': (0.1098, 0.2752), 'cert shuffled': (0.0818, 0.2822)}
+fold 2 GRU 8s
+fold 2 LSTM 9s
+fold 2 plain 363s
+  fold 2 seed 0 return error 0.05         violation -2.4e-03 width 0.0179 ratio 1.10 embedding-Euler escapes n=1/4/16 97%/100%/44%
+  fold 2 seed 0 return error 0.1          violation -4.2e-03 width 0.0353 ratio 1.10 embedding-Euler escapes n=1/4/16 95%/93%/14%
+  fold 2 seed 0 return error 0.2          violation -8.7e-03 width 0.0810 ratio 1.29 embedding-Euler escapes n=1/4/16 32%/19%/0%
+  fold 2 seed 0 5% past returns missing   violation -1.6e-03 width 0.0229 ratio 1.26 embedding-Euler escapes n=1/4/16 85%/83%/42%
+  fold 2 seed 0 one market missing today  violation -4.9e-04 width 0.1000 ratio 1.70 embedding-Euler escapes n=1/4/16 8%/4%/0%
+  fold 2 seed 1 return error 0.05         violation -1.5e-02 width 0.0224 ratio 1.32 embedding-Euler escapes n=1/4/16 99%/61%/0%
+  fold 2 seed 1 return error 0.1          violation -3.1e-02 width 0.0442 ratio 1.32 embedding-Euler escapes n=1/4/16 98%/6%/0%
+  fold 2 seed 1 return error 0.2          violation -6.0e-02 width 0.0909 ratio 1.40 embedding-Euler escapes n=1/4/16 34%/0%/0%
+  fold 2 seed 1 5% past returns missing   violation -4.3e-03 width 0.0292 ratio 1.64 embedding-Euler escapes n=1/4/16 91%/40%/9%
+  fold 2 seed 1 one market missing today  violation -1.1e-03 width 0.1227 ratio 3.09 embedding-Euler escapes n=1/4/16 4%/0%/0%
+  fold 2 seed 2 return error 0.05         violation -3.3e-03 width 0.0173 ratio 1.11 embedding-Euler escapes n=1/4/16 99%/100%/55%
+  fold 2 seed 2 return error 0.1          violation -5.8e-03 width 0.0343 ratio 1.11 embedding-Euler escapes n=1/4/16 98%/93%/11%
+  fold 2 seed 2 return error 0.2          violation -1.1e-02 width 0.0744 ratio 1.22 embedding-Euler escapes n=1/4/16 54%/16%/0%
+  fold 2 seed 2 5% past returns missing   violation -1.7e-03 width 0.0216 ratio 1.28 embedding-Euler escapes n=1/4/16 86%/80%/38%
+  fold 2 seed 2 one market missing today  violation -6.9e-04 width 0.0989 ratio 1.75 embedding-Euler escapes n=1/4/16 4%/4%/0%
+fold 2 cert 3665s
+fold 2 (2017, 2019, 2022) AUPRC / log loss {'Logit': (0.3257, 0.4183), 'GRU': (0.2921, 0.4274), 'GRU shuffled': (0.2119, 0.452), 'LSTM': (0.284, 0.4311), 'LSTM shuffled': (0.2135, 0.453), 'plain': (0.2825, 0.419), 'plain shuffled': (0.1814, 0.4473), 'cert': (0.2891, 0.422), 'cert shuffled': (0.1918, 0.4458)}
+fold 3 GRU 12s
+fold 3 LSTM 21s
+fold 3 plain 325s
+  fold 3 seed 0 return error 0.05         violation -1.4e-03 width 0.0136 ratio 1.08 embedding-Euler escapes n=1/4/16 99%/92%/95%
+  fold 3 seed 0 return error 0.1          violation -2.4e-03 width 0.0268 ratio 1.07 embedding-Euler escapes n=1/4/16 98%/84%/34%
+  fold 3 seed 0 return error 0.2          violation -4.6e-03 width 0.0547 ratio 1.12 embedding-Euler escapes n=1/4/16 78%/43%/9%
+  fold 3 seed 0 5% past returns missing   violation -8.0e-04 width 0.0187 ratio 1.30 embedding-Euler escapes n=1/4/16 89%/76%/57%
+  fold 3 seed 0 one market missing today  violation -3.5e-04 width 0.0649 ratio 1.29 embedding-Euler escapes n=1/4/16 42%/25%/4%
+  fold 3 seed 1 return error 0.05         violation -5.3e-03 width 0.0185 ratio 1.18 embedding-Euler escapes n=1/4/16 100%/89%/10%
+  fold 3 seed 1 return error 0.1          violation -9.9e-03 width 0.0367 ratio 1.18 embedding-Euler escapes n=1/4/16 93%/49%/0%
+  fold 3 seed 1 return error 0.2          violation -2.0e-02 width 0.0725 ratio 1.19 embedding-Euler escapes n=1/4/16 85%/11%/0%
+  fold 3 seed 1 5% past returns missing   violation -2.3e-03 width 0.0253 ratio 1.66 embedding-Euler escapes n=1/4/16 93%/62%/18%
+  fold 3 seed 1 one market missing today  violation -9.0e-04 width 0.0909 ratio 1.80 embedding-Euler escapes n=1/4/16 46%/0%/0%
+  fold 3 seed 2 return error 0.05         violation -2.2e-03 width 0.0145 ratio 1.09 embedding-Euler escapes n=1/4/16 99%/95%/90%
+  fold 3 seed 2 return error 0.1          violation -3.8e-03 width 0.0287 ratio 1.09 embedding-Euler escapes n=1/4/16 98%/89%/20%
+  fold 3 seed 2 return error 0.2          violation -8.6e-03 width 0.0626 ratio 1.23 embedding-Euler escapes n=1/4/16 52%/14%/1%
+  fold 3 seed 2 5% past returns missing   violation -1.1e-03 width 0.0193 ratio 1.30 embedding-Euler escapes n=1/4/16 81%/79%/55%
+  fold 3 seed 2 one market missing today  violation -4.8e-04 width 0.0917 ratio 1.66 embedding-Euler escapes n=1/4/16 0%/0%/0%
+fold 3 cert 3366s
+fold 3 (2020, 2022, 2026) AUPRC / log loss {'Logit': (0.1808, 0.2951), 'GRU': (0.1697, 0.3073), 'GRU shuffled': (0.1216, 0.3252), 'LSTM': (0.1684, 0.3064), 'LSTM shuffled': (0.1228, 0.3264), 'plain': (0.1621, 0.3098), 'plain shuffled': (0.1205, 0.3275), 'cert': (0.1813, 0.3078), 'cert shuffled': (0.1248, 0.3254)}
+
+MEAN over windows: AUPRC / log loss
+  Logit            0.2111 / 0.3406
+  GRU              0.2009 / 0.3479
+  GRU shuffled     0.1393 / 0.3668
+  LSTM             0.2003 / 0.3499
+  LSTM shuffled    0.1423 / 0.3688
+  plain            0.1987 / 0.3461
+  plain shuffled   0.1321 / 0.3658
+  cert             0.2006 / 0.3481
+  cert shuffled    0.1367 / 0.3642
+INTERVALS: worst violation, median width, median ratio, mean escape share of embedding Euler n=1/4/16
+  return error 0.05         -1.4e-03 0.0180 1.14 99%/90%/36%
+  return error 0.1          -2.4e-03 0.0356 1.14 98%/56%/9%
+  return error 0.2          -4.6e-03 0.0740 1.24 52%/12%/1%
+  5% past returns missing   -8.0e-04 0.0220 1.37 90%/67%/30%
+  one market missing today  -3.5e-04 0.0994 1.77 14%/3%/0%

@@ -1,0 +1,3 @@
+chi < 1: 364 networks, bound on P_k never exceeded (largest excess -5.98e-33), bound on the returned box never exceeded (largest excess 1.45e-17), accepted trial ranges contain the fixed range
+trial ranges that contain P_1: accepted in 400 of 400; largest number of trial ranges 3
+chi >= 1: 36 networks, guess and verify converged to a smaller fixed range in 0

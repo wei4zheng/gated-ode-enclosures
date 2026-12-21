@@ -1,0 +1,31 @@
+B. distance to the box of the differential inequalities after 5 gaps of length 1 (largest end difference; negative excess = proposed box contains it)
+  differential form scale 1 r0=0.05 e=0.05 n=  1: distance 3.162e-02  not contained by -1.5e-05
+  differential form scale 1 r0=0.05 e=0.05 n=  2: distance 1.518e-02  not contained by -6.9e-06
+  differential form scale 1 r0=0.05 e=0.05 n=  4: distance 7.419e-03  not contained by -3.3e-06
+  differential form scale 1 r0=0.05 e=0.05 n=  8: distance 3.664e-03  not contained by -1.7e-06
+  differential form scale 1 r0=0.05 e=0.05 n= 16: distance 1.819e-03  not contained by -8.2e-07
+  differential form scale 1 r0=0.05 e=0.05 n= 32: distance 9.051e-04  not contained by -4.1e-07
+  differential form scale 1 r0=0.05 e=0.05 n= 64: distance 4.503e-04  not contained by -2.0e-07
+  differential form scale 1 r0=0.0 e=0.0 n=  1: distance 3.038e-02  not contained by -2.4e-05
+  differential form scale 1 r0=0.0 e=0.0 n=  2: distance 1.454e-02  not contained by -1.2e-05
+  differential form scale 1 r0=0.0 e=0.0 n=  4: distance 7.094e-03  not contained by -5.9e-06
+  differential form scale 1 r0=0.0 e=0.0 n=  8: distance 3.501e-03  not contained by -3.0e-06
+  differential form scale 1 r0=0.0 e=0.0 n= 16: distance 1.738e-03  not contained by -1.5e-06
+  differential form scale 1 r0=0.0 e=0.0 n= 32: distance 8.648e-04  not contained by -7.4e-07
+  differential form scale 1 r0=0.0 e=0.0 n= 64: distance 4.338e-04  not contained by -3.7e-07
+  synaptic form r0=0.05 e=0.05 n=  1: distance 4.755e-01  not contained by -1.3e-02
+  synaptic form r0=0.05 e=0.05 n=  2: distance 3.505e-01  not contained by -7.9e-03
+  synaptic form r0=0.05 e=0.05 n=  4: distance 2.511e-01  not contained by -4.7e-03
+  synaptic form r0=0.05 e=0.05 n=  8: distance 1.923e-01  not contained by -2.5e-03
+  synaptic form r0=0.05 e=0.05 n= 16: distance 1.155e-01  not contained by -1.2e-03
+  synaptic form r0=0.05 e=0.05 n= 32: distance 6.123e-02  not contained by -6.2e-04
+  synaptic form r0=0.05 e=0.05 n= 64: distance 3.123e-02  not contained by -3.1e-04
+  synaptic form r0=0.0 e=0.0 n=  1: distance 7.739e-01  not contained by -3.0e-02
+  synaptic form r0=0.0 e=0.0 n=  2: distance 7.186e-01  not contained by -1.8e-02
+  synaptic form r0=0.0 e=0.0 n=  4: distance 6.800e-01  not contained by -1.1e-02
+  synaptic form r0=0.0 e=0.0 n=  8: distance 6.115e-01  not contained by -6.1e-03
+  synaptic form r0=0.0 e=0.0 n= 16: distance 4.803e-01  not contained by -3.3e-03
+  synaptic form r0=0.0 e=0.0 n= 32: distance 3.045e-01  not contained by -1.7e-03
+  synaptic form r0=0.0 e=0.0 n= 64: distance 1.603e-01  not contained by -8.8e-04
+C. one-step recursion of the width theorem, differential form with weak coupling (scale 0.3), 20000 random steps
+  q0 between 1.39 and 2.30; networks with q0 < 1: 0 of 40; largest excess over the recursion -inf (negative = holds)

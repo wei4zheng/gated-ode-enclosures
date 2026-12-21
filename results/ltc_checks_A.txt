@@ -1,0 +1,18 @@
+A. differential form, 16 units, 1/tau = 0.2, 4 inputs, 30 gaps, 200 admissible solutions, 6 seeds; state radius r0, input error e
+per method: largest share of states outside the box over the seeds / median box width; spread = sampled spread of the solutions
+scale=1.0 r0=0.05 e=0.05 gap=0.1: flow1 0.0000 0.0354 | flow4 0.0000 0.0338 | sep1 0.0000 0.0907 | emb 0.0000 0.0333 | frozen 0.0000 0.0335 | spread 0.0174
+scale=1.0 r0=0.05 e=0.05 gap=1.0: flow1 0.0000 0.0097 | flow4 0.0000 0.0080 | sep1 0.0000 0.1569 | emb 0.0000 0.0074 | frozen 0.0025 0.0074 | spread 0.0047
+scale=1.0 r0=0.05 e=0.05 gap=3.0: flow1 0.0000 0.0128 | flow4 0.0000 0.0078 | sep1 0.0000 0.2728 | emb 0.0000 0.0066 | frozen 0.1107 0.0066 | spread 0.0051
+scale=1.0 r0=0.05 e=0.05 gap=7.0: flow1 0.0000 0.0120 | flow4 0.0000 0.0073 | sep1 0.0000 0.5005 | emb 0.0000 0.0066 | frozen 0.3116 0.0067 | spread 0.0053
+scale=1.0 r0=0.01 e=0.01 gap=0.1: flow1 0.0000 0.0088 | flow4 0.0000 0.0072 | sep1 0.0000 0.0227 | emb 0.0000 0.0066 | frozen 0.0017 0.0067 | spread 0.0035
+scale=1.0 r0=0.01 e=0.01 gap=1.0: flow1 0.0000 0.0041 | flow4 0.0000 0.0020 | sep1 0.0000 0.0604 | emb 0.0000 0.0015 | frozen 0.1276 0.0015 | spread 0.0009
+scale=1.0 r0=0.01 e=0.01 gap=3.0: flow1 0.0000 0.0066 | flow4 0.0000 0.0026 | sep1 0.0000 0.1467 | emb 0.0000 0.0013 | frozen 0.6118 0.0013 | spread 0.0010
+scale=1.0 r0=0.01 e=0.01 gap=7.0: flow1 0.0000 0.0065 | flow4 0.0000 0.0019 | sep1 0.0000 0.3529 | emb 0.0000 0.0013 | frozen 0.7957 0.0013 | spread 0.0011
+scale=3.0 r0=0.05 e=0.05 gap=0.1: flow1 0.0000 0.0797 | flow4 0.0000 0.0736 | sep1 0.0000 0.3655 | emb 0.0000 0.0716 | frozen 0.0000 0.0716 | spread 0.0268
+scale=3.0 r0=0.05 e=0.05 gap=1.0: flow1 0.0000 0.0238 | flow4 0.0000 0.0152 | sep1 0.0000 2.0165 | emb 0.0000 0.0121 | frozen 0.0062 0.0119 | spread 0.0043
+scale=3.0 r0=0.05 e=0.05 gap=3.0: flow1 0.0000 0.0387 | flow4 0.0000 0.0194 | sep1 0.0000 2.0375 | emb 0.0000 0.0129 | frozen 0.2845 0.0127 | spread 0.0054
+scale=3.0 r0=0.05 e=0.05 gap=7.0: flow1 0.0000 0.0489 | flow4 0.0000 0.0208 | sep1 0.0000 2.0444 | emb 0.0000 0.0140 | frozen 0.5297 0.0144 | spread 0.0060
+scale=3.0 r0=0.01 e=0.01 gap=0.1: flow1 0.0000 0.0227 | flow4 0.0000 0.0164 | sep1 0.0000 0.1255 | emb 0.0000 0.0143 | frozen 0.0022 0.0143 | spread 0.0054
+scale=3.0 r0=0.01 e=0.01 gap=1.0: flow1 0.0000 0.0136 | flow4 0.0000 0.0053 | sep1 0.0000 2.0117 | emb 0.0000 0.0024 | frozen 0.3172 0.0024 | spread 0.0009
+scale=3.0 r0=0.01 e=0.01 gap=3.0: flow1 0.0000 0.0283 | flow4 0.0000 0.0086 | sep1 0.0000 2.0359 | emb 0.0000 0.0026 | frozen 0.7931 0.0025 | spread 0.0011
+scale=3.0 r0=0.01 e=0.01 gap=7.0: flow1 0.0000 0.0379 | flow4 0.0000 0.0091 | sep1 0.0000 2.0434 | emb 0.0000 0.0028 | frozen 0.9011 0.0029 | spread 0.0012
