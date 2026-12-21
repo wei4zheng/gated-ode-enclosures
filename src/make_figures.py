@@ -22,6 +22,8 @@ Y, M = D[1][ii.cpu().numpy()], D[2][ii.cpu().numpy()] > 0; t = days[s]
 f, ax = plt.subplots(2, 1, figsize=(7.2, 3.7), sharex=True, constrained_layout=True)
 for a, j, nm in zip(ax, (1, 2), ('Australian dollar', 'Korean won')):
     a.fill_between(t, B[.2][0][:, j], B[.2][1][:, j], color='#b6d5f8', lw=0, label='Interval, return error 0.2'); a.fill_between(t, B[.1][0][:, j], B[.1][1][:, j], color='#519ced', lw=0, label='Interval, return error 0.1'); a.plot(t, mid[:, j], c=C['ink'], lw=.9, label='Point warning'); e = (Y[:, j] > 0) & M[:, j]; a.plot(t[e], np.full(e.sum(), -.035), '|', c=C['orange'], ms=6, mew=1.2, label='Extreme loss within 5 days'); a.set(ylim=(-.07, None), ylabel='Warning probability'); a.set_title(nm, fontsize=9, loc='left')
+import matplotlib.ticker as mt
+for a in ax: a.yaxis.set_major_locator(mt.MultipleLocator(.2)); a.yaxis.set_major_formatter(mt.FormatStrFormatter('%.1f'))   # same ticks in both panels
 ax[0].legend(ncol=4, loc='lower center', bbox_to_anchor=(.5, 1.12), columnspacing=1.2, handlelength=1.5); ax[1].xaxis.set_major_formatter(mdates.DateFormatter('%b %Y')); save(f, 'fig6_intervals')
 print('inside:', all(((mid >= B[e][0] - 1e-9) & (mid <= B[e][1] + 1e-9)).all() for e in B), 'median width', {e: np.round(np.median(B[e][1] - B[e][0], 0), 3) for e in B}, 'days', len(t), 'days by window', [len(o['P', k][0]) for k in range(4)], 'valid labels', [int(o['P', k][2].sum()) for k in range(4)], 'events', [int(np.nansum(o['P', k][1][o['P', k][2]])) for k in range(4)])
 # facts for the text: logit widths by month, decay rates, coupling, position of the point value for all windows
