@@ -1,9 +1,11 @@
-"""Post-test check of the 60th record of each market (third review round, Section 6.4): its scale and tail quantile used the first
-61 returns. Quantifies the change of the three inputs and of the standardisation; no network is retrained.
-Writes record59.json and record59.txt next to this script. Usage: python checks/record59.py"""
+"""Post-test check of the 60th record of each market (Section 6.4): its scale and tail quantile used the first 61 returns.
+Quantifies the change of the three inputs and of the standardisation; no network is retrained. The test group uses the
+test splits (to 2026), the development group the development splits (to 2012). Writes record59.json and record59.txt
+next to this script. Usage: python checks/record59.py"""
 import sys
 sys.dont_write_bytecode=True
-from logit_fix import NN, panel, root, setup, np, json
+from logit_fix import NN, panel, setup, np, json, dev_names, test_names, root
+DEV=[(1997,1999,2003),(2001,2003,2007),(2005,2007,2010),(2008,2010,2012)]
 from datetime import date
 
 def day(d):
@@ -18,8 +20,20 @@ def features(r,n):
 def stats(x):
     return x.mean((0,1))[:3],x.std((0,1))[:3]+1e-6
 
-def analyze(test):
+def analyze(test, folds, last):
+    saved=NN.FOLDS,NN.N,NN.K
+    try:
+        NN.FOLDS=folds
+        NN.N=test_names if test else dev_names
+        NN.K=len(NN.N)
+        assert NN.FOLDS[-1][-1]==last  # panel reads last from FOLDS
+        return analyze_group(test,last)
+    finally:
+        NN.FOLDS,NN.N,NN.K=saved
+
+def analyze_group(test,last):
     D,_,z,cal=panel(test)
+    assert D[4].max()==last
     x=D[0]
     corrected=x.copy()
     records={}
@@ -37,6 +51,9 @@ def analyze(test):
         tr=tr.numpy()
         ends=tr[D[2][tr].any(1)]
         windows=ends[:,None]+np.arange(-59,1)
+        if not test:
+            print(fold,'zero-based first input',windows.min(),'last affected',
+                  max(i for row in records.values() for i in row['indices']))
         mu,sd=stats(x[tr])
         new_mu,new_sd=stats(corrected[tr])
         def relative(a,b):
@@ -63,7 +80,9 @@ def analyze(test):
 
 if __name__=='__main__':
     data=dict(features=['r/sd','abs(r/sd)','clip(-q/sd,0,8)'],direction='60 minus 61',
-              test=analyze(True),development=analyze(False))
+              test=analyze(True,NN.FOLDS,2026),development=analyze(False,DEV,2012))
+    assert json.loads(json.dumps(data['test'],default=lambda a:a.tolist()))==json.loads((root/'record59.json').read_text(encoding='utf8'))['test']  # the test group is unchanged from the earlier version
+    print('test identical')
     (root/'record59.json').write_text(json.dumps(data,default=lambda a:a.tolist(),indent=2,allow_nan=False),encoding='utf8')
     def fmt(a): return ' '.join(f'{v:+.9g}' for v in a)
     lines=['Order: r/sd, abs(r/sd), clip(-q/sd,0,8). Delta = r[:60] minus r[:61]. Relative = delta / original.']

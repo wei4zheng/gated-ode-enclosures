@@ -41,47 +41,47 @@ CHF 1990-03-28 aligned=['1990-03-28'] 60=+0.175757129 +0.175757129 +1.7502699 61
 CAD 1990-03-28 aligned=['1990-03-28'] 60=-0.054598362 +0.054598362 +2.07235232 61=-0.0548883881 +0.0548883881 +2.08169968 delta=+0.000290026168 -0.000290026168 -0.0093473654
 UST2 1990-03-28 aligned=['1990-03-28'] 60=+0.562749261 +0.562749261 +2.13001213 61=+0.564826045 +0.564826045 +2.13623512 delta=-0.00207678392 -0.00207678392 -0.00622299632
 UST10 1990-03-28 aligned=['1990-03-28'] 60=+0.215174024 +0.215174024 +1.96644176 61=+0.21400649 +0.21400649 +1.95159541 delta=+0.00116753395 +0.00116753395 +0.0148463517
-fold=(2010, 2012, 2016) train=['1992-01-22', '2010-12-21'] labelled days=4767
+fold=(1997, 1999, 2003) train=['1992-01-22', '1997-12-19'] labelled days=1497
 mean_relative setup=+0 +0 +0 float64=+0 +0 +0
 sd_relative setup=+0 +0 +0 float64=+0 +0 +0
-SPX train=False samples=0 delta_sd=-0.00949968548 -0.0140254838 +0.0737631271
-WTI train=False samples=0 delta_sd=-0.000972468616 -0.00143576783 +0.0129172424
-GBP train=False samples=0 delta_sd=-0.000669505744 -0.00098846872 +0.0531103082
-JPY train=False samples=0 delta_sd=-0.0608164595 +0.0897903692 +0.760935312
-CHF train=False samples=0 delta_sd=+0.00187372615 +0.0027663985 +0.177989567
-CAD train=False samples=0 delta_sd=+0.000277695565 -0.000409994062 -0.0558567
-UST2 train=False samples=0 delta_sd=-0.00198848844 -0.00293583534 -0.0371865252
-UST10 train=False samples=0 delta_sd=+0.00111789568 +0.00165047861 +0.0887167859
-fold=(2014, 2016, 2019) train=['1992-01-22', '2014-12-19'] labelled days=5773
+SPX train=False samples=0 delta_sd=-0.00982768865 -0.0143710944 +0.0661049333
+WTI train=False samples=0 delta_sd=-0.00100604581 -0.00147114748 +0.0115761557
+GBP train=False samples=0 delta_sd=-0.000692622299 -0.00101282619 +0.0475963197
+JPY train=False samples=0 delta_sd=-0.0629163176 +0.0920029494 +0.681933916
+CHF train=False samples=0 delta_sd=+0.00193842178 +0.00283456705 +0.159510435
+CAD train=False samples=0 delta_sd=+0.00028728378 -0.00042009698 -0.0500575773
+UST2 train=False samples=0 delta_sd=-0.00205714655 -0.00300817908 -0.0333257668
+UST10 train=False samples=0 delta_sd=+0.00115649415 +0.00169114908 +0.0795060819
+fold=(2001, 2003, 2007) train=['1992-01-22', '2001-12-19'] labelled days=2500
 mean_relative setup=+0 +0 +0 float64=+0 +0 +0
 sd_relative setup=+0 +0 +0 float64=+0 +0 +0
-SPX train=False samples=0 delta_sd=-0.00969845245 -0.014264903 +0.0755241272
-WTI train=False samples=0 delta_sd=-0.000992816094 -0.00146027682 +0.013225625
-GBP train=False samples=0 delta_sd=-0.000683514168 -0.00100534218 +0.0543782487
-JPY train=False samples=0 delta_sd=-0.0620889546 +0.0913231178 +0.779101668
-CHF train=False samples=0 delta_sd=+0.00191293112 +0.00281362176 +0.18223884
-CAD train=False samples=0 delta_sd=+0.000283505937 -0.000416992784 -0.0571902072
-UST2 train=False samples=0 delta_sd=-0.00203009464 -0.00298595093 -0.0380743058
-UST10 train=False samples=0 delta_sd=+0.001141286 +0.00167865278 +0.0908347855
-fold=(2017, 2019, 2022) train=['1992-01-22', '2017-12-19'] labelled days=6528
+SPX train=False samples=0 delta_sd=-0.00959654264 -0.0142043685 +0.0724179698
+WTI train=False samples=0 delta_sd=-0.000982383738 -0.00145407999 +0.0126816813
+GBP train=False samples=0 delta_sd=-0.000676331909 -0.00100107591 +0.0521417793
+JPY train=False samples=0 delta_sd=-0.0614365336 +0.0909355791 +0.747058763
+CHF train=False samples=0 delta_sd=+0.00189283034 +0.00280168188 +0.174743718
+CAD train=False samples=0 delta_sd=+0.000280526901 -0.000415223234 -0.0548380875
+UST2 train=False samples=0 delta_sd=-0.00200876272 -0.00297327975 -0.0365083852
+UST10 train=False samples=0 delta_sd=+0.00112929355 +0.00167152925 +0.0870989311
+fold=(2005, 2007, 2010) train=['1992-01-22', '2005-12-20'] labelled days=3508
 mean_relative setup=+0 +0 +0 float64=+0 +0 +0
 sd_relative setup=+0 +0 +0 float64=+0 +0 +0
-SPX train=False samples=0 delta_sd=-0.00967434644 -0.0141982572 +0.0719639332
-WTI train=False samples=0 delta_sd=-0.000990348397 -0.00145345438 +0.0126021714
-GBP train=False samples=0 delta_sd=-0.000681815258 -0.00100064521 +0.0518148677
-JPY train=False samples=0 delta_sd=-0.0619346293 +0.0908964548 +0.742374954
-CHF train=False samples=0 delta_sd=+0.00190817643 +0.00280047648 +0.173648134
-CAD train=False samples=0 delta_sd=+0.000282801268 -0.000415044588 -0.054494271
-UST2 train=False samples=0 delta_sd=-0.00202504873 -0.00297200052 -0.0362794898
-UST10 train=False samples=0 delta_sd=+0.00113844928 +0.00167081008 +0.0865528499
-fold=(2020, 2022, 2026) train=['1992-01-22', '2020-12-21'] labelled days=7284
+SPX train=False samples=0 delta_sd=-0.00975289753 -0.0145971705 +0.0758456334
+WTI train=False samples=0 delta_sd=-0.000998389555 -0.00149429054 +0.0132819265
+GBP train=False samples=0 delta_sd=-0.000687351274 -0.00102875927 +0.0546097369
+JPY train=False samples=0 delta_sd=-0.062437509 +0.0934502757 +0.782418304
+CHF train=False samples=0 delta_sd=+0.00192366991 +0.00287915848 +0.183014631
+CAD train=False samples=0 delta_sd=+0.00028509748 -0.000426705653 -0.0574336659
+UST2 train=False samples=0 delta_sd=-0.00204149117 -0.00305550166 -0.0382363882
+UST10 train=False samples=0 delta_sd=+0.00114769294 +0.00171775306 +0.0912214692
+fold=(2008, 2010, 2012) train=['1992-01-22', '2008-12-19'] labelled days=4263
 mean_relative setup=+0 +0 +0 float64=+0 +0 +0
 sd_relative setup=+0 +0 +0 float64=+0 +0 +0
-SPX train=False samples=0 delta_sd=-0.00956319422 -0.0139208014 +0.0690940121
-WTI train=False samples=0 delta_sd=-0.00097896991 -0.00142505165 +0.0120995969
-GBP train=False samples=0 delta_sd=-0.000673981625 -0.000981091062 +0.0497484912
-JPY train=False samples=0 delta_sd=-0.0612230389 +0.0891201985 +0.712769046
-CHF train=False samples=0 delta_sd=+0.00188625267 +0.00274575087 +0.166723047
-CAD train=False samples=0 delta_sd=+0.000279552057 -0.000406933979 -0.0523210398
-UST2 train=False samples=0 delta_sd=-0.00200178218 -0.00291392307 -0.034832664
-UST10 train=False samples=0 delta_sd=+0.0011253692 +0.00163815989 +0.0831011228
+SPX train=False samples=0 delta_sd=-0.00930928124 -0.0137928816 +0.0750493361
+WTI train=False samples=0 delta_sd=-0.000952977217 -0.00141195669 +0.0131424806
+GBP train=False samples=0 delta_sd=-0.000656086696 -0.000972075706 +0.0540363936
+JPY train=False samples=0 delta_sd=-0.0595975021 +0.0883012631 +0.774203756
+CHF train=False samples=0 delta_sd=+0.00183617065 +0.00272051985 +0.181093175
+CAD train=False samples=0 delta_sd=+0.000272129653 -0.000403194617 -0.0568306744
+UST2 train=False samples=0 delta_sd=-0.00194863274 -0.00288714671 -0.0378349473
+UST10 train=False samples=0 delta_sd=+0.00109548945 +0.00162310666 +0.0902637422
