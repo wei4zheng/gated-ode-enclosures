@@ -1,5 +1,5 @@
-"""Paired bootstrap for the exchanged-history test of Section 6.4 (Table 6). For each seed the first 59 of the 60 input
-vectors of a forecast day were replaced by those of another day of the window (final_test_r2.py), keeping the last vector and
+"""Paired bootstrap for the permuted-history test of Section 6.4 (Table 6). For each seed the first 59 of the 60 input
+vectors were permuted as a block across the forecast dates of the window (final_test_r2.py), keeping the last vector and
 the time grid. Reads the archived daily probabilities only; same block bootstrap as logit_fix.py. Writes hist_boot.json and
 hist_boot.txt next to this script. Usage: python checks/hist_boot.py"""
 import json

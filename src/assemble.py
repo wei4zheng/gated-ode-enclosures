@@ -15,7 +15,7 @@ def row2(m, k, label):
 SC = [('return error 0.05', 'Return error 0.05'), ('return error 0.1', 'Return error 0.1'), ('return error 0.2', 'Return error 0.2'), ('5% past returns missing', '5% of past returns missing'), ('one market missing today', 'Own market missing today')]
 T4 = ['| Uncertainty | Violations | Attained width | Interval width (1 / 4 / 16 steps) | Ratio | Missed by embedding (1 / 4 / 16 steps) |', '| *Interval training* | | | | | |'] + [row2('cert', k, n) for k, n in SC]
 for m, n in (('plain2', '*Ordinary training, matched settings*'), ('plain', '*Ordinary training, default settings*')): T4 += [f'| {n} | | | | | |'] + [row2(m, k, lab) for k, lab in (SC[1], SC[4])]
-NM = [('Logit', 'Logistic regression with VIX'), ('GRU', 'GRU'), ('LSTM', 'LSTM'), ('plain', 'Proposed, ordinary training (default settings)'), ('plain2', 'Proposed, ordinary training (matched settings)'), ('cert', 'Proposed, interval training'), ('cert shuffled', 'Proposed, interval training, history exchanged')]
+NM = [('Logit', 'Logistic regression with VIX'), ('GRU', 'GRU'), ('LSTM', 'LSTM'), ('plain', 'Proposed, ordinary training (default settings)'), ('plain2', 'Proposed, ordinary training (matched settings)'), ('cert', 'Proposed, interval training'), ('cert shuffled', 'Proposed, interval training, history permuted')]
 T5 = ['| Model | 2013–2016 | 2017–2019 | 2020–2022 | 2023–2026 | Mean | Log loss |']
 for k, n in NM: a = [o['score', f][k] for f in range(4)]; T5.append(f'| {n} | ' + ' | '.join(f'{x[0]:.3f}' for x in a) + f' | {np.mean([x[0] for x in a]):.3f} | {np.mean([x[1] for x in a]):.3f} |')
 
