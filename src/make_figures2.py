@@ -1,7 +1,7 @@
 """Data figures 3, 4 and 5 of the paper, from saved result files (no training, no new computation).  args: base folder
 fig3_networks: random graph networks (network_table.txt, second_order.txt)
 fig4_ltc:      random liquid time-constant networks (ltc_exact_A.txt, ltc_exact_table.txt: the tables of ltc_checks_A.txt and ltc_table.txt with full precision; ltc_checks_BC.txt)
-fig5_training: computed width against attained width for every trained network (final_r2.pkl; liquid networks: trained, 120 days, as in Table 3)"""
+fig5_training: computed width against attained width for every trained network (final_r2.pkl; liquid networks: trained, 120 days, as in Table 5)"""
 import sys, os, re, pickle
 import numpy as np, matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -73,7 +73,7 @@ if __name__ == '__main__':
     Dm, Sy = rows('ltc_exact_A', 'scale'), rows('ltc_exact_table', 'wmax'); g = [.1, 1., 3., 7.]
     f, ax = panels()
     a = ax[0]
-    for k, c, m, nm in (('sep1', OR, ':^', 'Separable bound'), ('flow1', BL, '-o', 'Algorithm 1, one step'), ('flow4', AQ, '--s', 'Algorithm 1, four steps'), ('emb', GR, '-.D', 'Inequalities (19), resolved')): a.plot(g, [Dm[1., .05, q][k][1] for q in g], m, c=c, mfc='none' if c == AQ else c, label=nm, **(dict(K, ms=4) if c == AQ else K))
+    for k, c, m, nm in (('sep1', OR, ':^', 'Separable bound'), ('flow1', BL, '-o', 'Algorithm 1, one step'), ('flow4', AQ, '--s', 'Algorithm 1, four steps'), ('emb', GR, '-.D', 'Inequalities, resolved')): a.plot(g, [Dm[1., .05, q][k][1] for q in g], m, c=c, mfc='none' if c == AQ else c, label=nm, **(dict(K, ms=4) if c == AQ else K))
     a.plot(g, [Dm[1., .05, q]['spread'] for q in g], '-', c=INK, lw=.9, label='Spread of solutions')
     a.set(xscale='log', yscale='log', ylim=(3e-3, 4), xlabel='Gap length', ylabel='Median box width', title='(a) Width, differential form'); handles, labels = a.get_legend_handles_labels()
     order = [3, 2, 1, 4, 0]
@@ -87,7 +87,7 @@ if __name__ == '__main__':
     for nm, lab, c, m in (('differential form scale 1', 'Differential, $\\sigma_W=1$', BL, '-o'), ('synaptic form', 'Synaptic, $w_{\\mathrm{max}}=1$', OR, '-^')):
         d = [fl(re.search(rf'{nm} r0=0.05 e=0.05 n=\s*{q}: distance (\S+)', T)[1]) for q in n]; a.plot(n, d, m, c=c, label=lab, **K); print(nm, 'distance', d, 'ratios', np.round(np.array(d[:-1]) / np.array(d[1:]), 2))
     a.plot([4, 32], [1.6e-2, 2e-3], '-', c=GR, lw=.6); a.text(15, 7e-3, 'slope $-1$', fontsize=8, color="#555555")
-    a.set(xscale='log', yscale='log', xlabel='Steps per gap, $n$', ylabel='Distance to the box of (19)', title='(c) Small steps'); a.set_xticks(n, [str(z) for z in n]); a.minorticks_off(); a.legend(loc='lower left', borderaxespad=.45)
+    a.set(xscale='log', yscale='log', xlabel='Steps per gap, $n$', ylabel='Distance to the resolved box', title='(c) Small steps'); a.set_xticks(n, [str(z) for z in n]); a.minorticks_off(); a.legend(loc='lower left', borderaxespad=.45)
     for a in ax: a.title.set_fontsize(8.5)
     save(f, 'fig4_ltc')
 

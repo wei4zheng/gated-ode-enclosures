@@ -13,7 +13,7 @@ python src/fig_step.py .
 python src/make_figures2.py .
 ```
 
-These commands use saved results and synthetic examples. They require no market downloads or training. Only load pickle files from a trusted copy. The table reader prints pipe-delimited rows and runs consistency checks. It retains the numerical parts of the original assembly programs, without manuscript templates. Table 1 was transcribed in the paper. The new reader selects its 12 rows from the rounded summary and checks the zero counts against the higher-precision file. The original internal variables T4 and T5 correspond to published Tables 5 and 6. The figure scripts write to `figures/`. Figure 6 separately requires reconstructed data.
+These commands use saved results and synthetic examples. They require no market downloads or training. Only load pickle files from a trusted copy. The table reader prints pipe-delimited rows and runs consistency checks. It retains the numerical parts of the original assembly programs, without manuscript templates. Table 1 was transcribed in the paper. The new reader selects its 12 rows from the rounded summary and checks the zero counts against the higher-precision file. The original internal variables T4 and T5 correspond to published Tables 4 and 6. The figure scripts write to `figures/`. Figure 6 separately requires reconstructed data.
 
 **Holdout protocol (Section 6.4).** The final test on EUR, AUD, KRW and INR was run exactly twice. Run 1 filled pre-1999 euro inputs in training periods with the first 1999 record. Run 2 uses neutral features until a market has 60 records. The model inputs use a positive magnitude for the negative tail threshold. The settings and criteria were frozen. Use the second run for all reported test tables and plots. Never tune on these four currencies. The historical `src/final_test.py` and `results/final_new.txt` document the error. Do not rerun the test for routine replication. The corrected producer `src/final_test_r2.py` expects SPLIT=test. Leave SPLIT unset for development.
 
@@ -21,21 +21,21 @@ These commands use saved results and synthetic examples. They require no market 
 
 ## Table and figure index
 
-Bare script names refer to `src/`, bare result names to `results/`. Each table goes through `assemble.py`. Tables 3 and 4 also use `review_numbers.py`. The combined reader checks supporting experiments, so keep all result folders together.
+Bare script names refer to `src/`, bare result names to `results/`. Each table goes through `assemble.py`. Tables 3 and 5 also use `review_numbers.py`. The combined reader checks supporting experiments, so keep all result folders together.
 
 | Item | Computation or renderer | Saved inputs and outputs |
 |---|---|---|
 | Table 1 · random graphs | network_table.py, network_exact.py | network_table.txt, network_exact.txt |
 | Table 2 · random liquid networks | ltc_checks.py A, ltc_table.py, ltc_exact.py | ltc_checks_A.txt, ltc_table.txt, ltc_exact_A.txt, ltc_exact_table.txt. Additional checks use ltc_checks_BC.txt and ltc_checks_C.txt |
-| Table 3 · trained liquid networks | ltc_warn.py and ltc_warn_job.py for precision, trained/r4.py and trained/supplement/*.py for 120-day widths and decisions | ltc_warn_dev.pkl, trained/part*_*.json and trained/supplement/part*_*.json (72 files, error 0.1 uses suffix _0). trained/extra*.json and trained/r5.json support the accompanying checks |
-| Table 4 · guess and verify | benchmarks/r1.py and benchmarks/supplement/a3_steps.py | benchmarks/r1.json and benchmarks/supplement/a3_steps.json |
-| Table 5 · warning ranges | final_test_r2.py, assemble.py function row2 (medians within a model use `torch.median`, the lower of the two middle values; the median over the 12 models uses `numpy.median`) | final_r2.pkl (tot), final_r2.txt |
+| Table 3 · guess and verify | benchmarks/r1.py and benchmarks/supplement/a3_steps.py | benchmarks/r1.json and benchmarks/supplement/a3_steps.json |
+| Table 4 · warning ranges | final_test_r2.py, assemble.py function row2 (medians within a model use `torch.median`, the lower of the two middle values; the median over the 12 models uses `numpy.median`) | final_r2.pkl (tot), final_r2.txt |
+| Table 5 · trained liquid networks | ltc_warn.py and ltc_warn_job.py for precision, trained/r4.py and trained/supplement/*.py for 120-day widths and decisions | ltc_warn_dev.pkl, trained/part*_*.json and trained/supplement/part*_*.json (72 files, error 0.1 uses suffix _0). trained/extra*.json and trained/r5.json support the accompanying checks |
 | Table 6 · precision and loss | final_test_r2.py, final_boot_r2.py for paired uncertainty; checks/logit_fix.py for the logistic-regression row | final_r2.pkl (score), final_r2.txt, final_boot_r2.txt, checks/logit_fix.json |
 | Figure 1 · overview | Schematic drawn in Microsoft Visio (see the caption in the paper) | Not generated from data |
 | Figure 2 · one step | fig_step.py, gated.py | Synthetic parameters in the script → fig2_step.png |
 | Figure 3 · graphs | make_figures2.py, network_table.py, second_order.py, refinement/refine.py and refinement/verify.py | network_table.txt, second_order.txt, refinement/T4.json → fig3_networks.png |
 | Figure 4 · liquid networks | make_figures2.py, ltc_exact.py and ltc_checks.py BC | ltc_exact_A.txt, ltc_exact_table.txt, ltc_checks_BC.txt → fig4_ltc.png |
-| Figure 5 · trained models | make_figures2.py, final_test_r2.py and Table 3 producers | final_r2.pkl and the 18 part*_0.json files across trained/ and trained/supplement/ → fig5_training.png |
+| Figure 5 · trained models | make_figures2.py, final_test_r2.py and Table 5 producers | final_r2.pkl and the 18 part*_0.json files across trained/ and trained/supplement/ → fig5_training.png |
 | Figure 6 · warning intervals | make_figures.py, prep_new.py and final_test_r2.py | data/panel_new.npz and final_r2.pkl (window 2, cert, seed 0) → fig6_intervals.png. See figure_facts.txt for numerical checks |
 
 ## Obtain the market series

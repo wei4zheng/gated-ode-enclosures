@@ -1,4 +1,4 @@
-"""Algorithm 1 with three passes, one and four steps per gap, on all 31 settings of r1.py (for Table 4 and the settings in which the 1% test halves its step)."""
+"""Algorithm 1 with three passes, one and four steps per gap, on all 31 settings of r1.py (for Table 3 and the settings in which the 1% test halves its step)."""
 import sys, os, json
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.dirname(H)); os.chdir(os.path.dirname(H)); sys.path.insert(0, os.path.join(H, '..', '..', 'src'))
 import r1, numpy as np
