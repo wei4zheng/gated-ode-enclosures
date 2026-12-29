@@ -1,6 +1,6 @@
 # Gated ODE enclosures
 
-Replication materials for *Test-free interval enclosures for liquid time-constant and related gated neural differential equations, with application to tail-risk warning*.
+Replication materials for *Interval enclosures without trial ranges for liquid time-constant and related gated neural differential equations, with application to extreme-loss warning*.
 
 ## Check the published numbers first
 

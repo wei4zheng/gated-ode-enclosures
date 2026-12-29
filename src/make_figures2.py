@@ -79,12 +79,12 @@ if __name__ == '__main__':
     order = [3, 2, 1, 4, 0]
     a.legend([handles[i] for i in order], [labels[i] for i in order], loc='upper left', labelspacing=.09)
     a = ax[1]
-    for R, key, c, m, nm in ((Dm, 1., BL, '-o', 'Differential, $s=1$'), (Dm, 3., BL, '--s', 'Differential, $s=3$'), (Sy, 1., OR, '-^', 'Synaptic, $w_{\\mathrm{max}}=1$'), (Sy, 3., OR, '--D', 'Synaptic, $w_{\\mathrm{max}}=3$')):
+    for R, key, c, m, nm in ((Dm, 1., BL, '-o', 'Differential, $\\sigma_W=1$'), (Dm, 3., BL, '--s', 'Differential, $\\sigma_W=3$'), (Sy, 1., OR, '-^', 'Synaptic, $w_{\\mathrm{max}}=1$'), (Sy, 3., OR, '--D', 'Synaptic, $w_{\\mathrm{max}}=3$')):
         if all((key, .05, q) in R for q in g): a.plot(g, [100 * R[key, .05, q]['frozen'][0] for q in g], m, c=c, label=nm, clip_on=False, zorder=3, **K)
     a.set(xscale='log', ylim=(0, 60), xlabel='Gap length', ylabel='States outside the box (%)', title='(b) One step with frozen ranges'); a.legend(loc='upper left', borderaxespad=.45, labelspacing=.2)
     for a in ax[:2]: a.set_xticks(g, ['0.1', '1', '3', '7']); a.minorticks_off()
     a = ax[2]; T = rd('ltc_checks_BC'); n = [1, 2, 4, 8, 16, 32, 64]
-    for nm, lab, c, m in (('differential form scale 1', 'Differential, $s=1$', BL, '-o'), ('synaptic form', 'Synaptic, $w_{\\mathrm{max}}=1$', OR, '-^')):
+    for nm, lab, c, m in (('differential form scale 1', 'Differential, $\\sigma_W=1$', BL, '-o'), ('synaptic form', 'Synaptic, $w_{\\mathrm{max}}=1$', OR, '-^')):
         d = [fl(re.search(rf'{nm} r0=0.05 e=0.05 n=\s*{q}: distance (\S+)', T)[1]) for q in n]; a.plot(n, d, m, c=c, label=lab, **K); print(nm, 'distance', d, 'ratios', np.round(np.array(d[:-1]) / np.array(d[1:]), 2))
     a.plot([4, 32], [1.6e-2, 2e-3], '-', c=GR, lw=.6); a.text(15, 7e-3, 'slope $-1$', fontsize=8, color="#555555")
     a.set(xscale='log', yscale='log', xlabel='Steps per gap, $n$', ylabel='Distance to the box of (19)', title='(c) Small steps'); a.set_xticks(n, [str(z) for z in n]); a.minorticks_off(); a.legend(loc='lower left', borderaxespad=.45)
