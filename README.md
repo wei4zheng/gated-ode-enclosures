@@ -1,6 +1,6 @@
 # Gated ODE enclosures
 
-Replication materials for *Interval enclosures without trial ranges for liquid time-constant and related gated neural differential equations, with application to extreme-loss warning*.
+Replication materials for *Interval enclosures without trial ranges for liquid time-constant networks and related neural differential equations*.
 
 ## Check the published numbers first
 
